@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHAMS STAGE | Lyric Flow</title>
+<style>
+:root{color-scheme:dark;--bg:#0a0f16;--panel:#111a23;--panel2:#18242e;--line:#293742;--text:#f4f5f5;--muted:#91a1ac;--cyan:#5de1d2;--gold:#f0bc61;--danger:#ff8092}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text)}button,input,textarea,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+#presenter{min-height:100vh}.topbar{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 25px;border-bottom:1px solid var(--line);background:rgba(15,22,30,.92)}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:44px;height:44px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(145deg,#2cc3b0,#147b84);color:#061b22;font-size:25px;font-weight:900;box-shadow:0 0 24px #24bdaa1c}.brand strong{display:block;letter-spacing:.13em;font-size:16px;direction:ltr}.brand span{display:block;font-size:11px;color:var(--muted);margin-top:2px}.top-actions,.inline-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.chip{font-size:11px;color:var(--cyan);background:#0c242a;border:1px solid #205359;border-radius:99px;padding:7px 12px}.btn{border:1px solid #354552;background:#1d2c37;color:#e9f2f4;padding:11px 15px;border-radius:11px;font-weight:650;transition:.18s}.btn:hover{background:#29404c;transform:translateY(-1px)}.btn.primary{background:linear-gradient(130deg,#43cbb7,#2fa0b3);border-color:#2fa6a6;color:#07232b}.btn.danger{color:#ffd2d9;border-color:#553443;background:#30222b}.btn.ghost{background:transparent}.btn.small{padding:7px 11px;font-size:12px}.btn:disabled{opacity:.4;cursor:not-allowed;transform:none}.app-grid{display:grid;grid-template-columns:248px minmax(430px,1fr) 345px;gap:16px;max-width:1800px;margin:0 auto;padding:19px}.pane{background:linear-gradient(155deg,#121c25,#101720);border:1px solid #23313b;border-radius:18px;overflow:hidden;min-width:0}.pane-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:18px;border-bottom:1px solid var(--line)}.pane-head h2{font-size:14px;margin:0}.pane-head small{color:var(--muted);font-size:11px}.song-list{padding:10px;display:flex;flex-direction:column;gap:6px;max-height:calc(100vh - 240px);overflow:auto}.song{border:1px solid transparent;background:transparent;color:#bdcbd1;border-radius:12px;padding:12px 11px;display:flex;align-items:center;text-align:right;gap:10px;width:100%}.song:hover{background:#202c37}.song.active{background:#203c41;border-color:#337d7b;color:#f1fff9}.song-num{background:#263540;color:#99aab1;width:29px;height:29px;border-radius:9px;display:grid;place-items:center;flex-shrink:0}.song.active .song-num{color:#0c2a2b;background:#74e2ce}.song-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;font-weight:650}.side-note{padding:14px 17px;border-top:1px solid var(--line);font-size:11px;line-height:1.8;color:var(--muted)}.workspace{padding:18px;display:flex;flex-direction:column;gap:15px}.heading-row{display:flex;justify-content:space-between;gap:12px;align-items:center}.heading-row h1{font-size:19px;margin:0}.eyebrow{font-size:10px;font-weight:800;color:var(--cyan);letter-spacing:.15em;direction:ltr}.subtle{font-size:12px;color:var(--muted)}.stage-wrap{width:100%;aspect-ratio:16/9;border:1px solid #40505b;border-radius:16px;overflow:hidden;box-shadow:0 20px 45px #0007}.stage{--main:#f0bc61;--other:#d8e0e9;position:relative;isolation:isolate;width:100%;height:100%;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at 50% 85%,#13424f 0%,transparent 49%),radial-gradient(ellipse at 22% 12%,#173446 0%,transparent 43%),#070c13;color:white;padding:7.5% 6% 8%}.stage:before{content:"";pointer-events:none;z-index:-1;position:absolute;inset:-50%;background:radial-gradient(circle at 50% 50%,transparent 42%,#0009 80%)}.stage:after{content:"";pointer-events:none;z-index:-1;position:absolute;width:68%;height:68%;border:1px solid #ffffff09;border-radius:50%;box-shadow:0 0 0 6vw #ffffff03,0 0 0 12vw #ffffff02}.stage[data-theme="velvet"]{background:radial-gradient(ellipse at 47% 85%,#4a1e36 0%,transparent 55%),radial-gradient(ellipse at 30% 4%,#3f202f 0%,transparent 40%),#0d0b15}.stage[data-theme="pure"]{background:#060608}.stage[data-accent="teal"]{--main:#70f2e2}.stage[data-accent="gold"]{--main:#f0bc61}.stage[data-accent="white"]{--main:#fff}.stage[data-accent="rose"]{--main:#ffb3b7}.stage .screen-tag{position:absolute;top:5%;left:5%;font-size:clamp(7px,1.1vw,15px);direction:ltr;font-weight:800;letter-spacing:.27em;color:#effffb58}.stage .section-label{font-size:clamp(8px,1.25vw,16px);letter-spacing:.025em;border:1px solid #ffffff2d;border-radius:90px;padding:.4em 1.2em;color:#d4e3e8aa;margin-bottom:2.3%;max-width:90%}.stage .stanza{width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.23em}.stage .lyric{max-width:100%;font-size:clamp(18px,4.7vw,78px);line-height:1.55;font-weight:800;letter-spacing:0;color:var(--other);opacity:.35;transition:color .22s, opacity .22s,transform .22s,text-shadow .22s;overflow-wrap:anywhere}.stage .lyric.current{color:var(--main);opacity:1;transform:scale(1.035);text-shadow:0 0 45px color-mix(in srgb,var(--main) 35%,transparent)}.stage .lyric.past{opacity:.2}.stage .screen-foot{position:absolute;bottom:5%;right:5%;left:5%;display:flex;align-items:center;gap:18px;justify-content:space-between;color:#d2e0e788;font-size:clamp(8px,1.1vw,14px)}.stage .track{height:3px;width:24%;background:#ffffff28;border-radius:20px;overflow:hidden}.stage .fill{height:100%;background:var(--main);border-radius:20px;transition:width .2s}.stage.blackout{background:#000!important}.stage.blackout>*{visibility:hidden}.stage .empty-message{font-size:clamp(16px,3vw,35px);color:#bdd3d8;opacity:.55}.stage .empty-message small{display:block;font-size:.4em;margin-top:1.4em}.stage-wrap .stage .lyric{font-size:clamp(15px,3vw,47px)!important}.stage-wrap .stage[data-many="true"] .lyric{font-size:clamp(13px,2.5vw,35px)!important}.controls{background:#17232d;border:1px solid #293b47;border-radius:13px;padding:12px;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}.control-main{min-width:137px}.key{display:inline-block;font-family:Consolas,monospace;background:#263640;padding:3px 7px;border:1px solid #45606e;border-radius:5px;color:#b6d1d6;font-size:10px;margin-right:6px}.control-status{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}.progress-text{font-weight:750;color:#d8edf0}.cue-panel{padding:0 18px 18px}.cue-panel h3{font-size:13px;color:#c4dce1;margin:5px 0 12px}.cues{max-height:230px;overflow:auto;display:flex;flex-direction:column;gap:5px}.cue{width:100%;border:1px solid transparent;background:#16242d;text-align:right;color:#91a4ad;padding:10px 13px;border-radius:10px;font-size:12px;display:flex;align-items:center;gap:9px}.cue:hover{background:#233542}.cue.is-current{color:#fff;background:#2d3a38;border-color:#9a7a49}.cue .index{font-size:11px;direction:ltr;color:#688c97;min-width:24px}.cue.is-current .index{color:var(--gold)}.cue-heading{font-size:10px;color:#5faeac;padding:11px 5px 4px}.edit-pane{padding:18px;display:flex;flex-direction:column;gap:15px}.edit-pane h2{font-size:15px;margin:0}.form-label{display:block;font-size:12px;color:#b5c6cd;margin-bottom:7px;font-weight:700}.text-input,.text-area,.select{width:100%;background:#0c141c;color:#eaf4f3;border:1px solid #2b424e;border-radius:10px;padding:11px 12px;outline:none}.text-area{resize:vertical;min-height:235px;line-height:1.8;font-size:13px}.field-note{font-size:11px;color:#879ba6;margin-top:7px;line-height:1.65}.settings{border-top:1px solid var(--line);padding-top:14px}.settings-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.settings-grid select{padding:8px}.range-line{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#aebfc8;margin-bottom:4px}.range{width:100%;accent-color:#46d5c1}.auto-row{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid #30414d;padding:12px;border-radius:11px;background:#13212a}.switch{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:#d5e8e8;cursor:pointer}.switch input{accent-color:#53d5c2;width:17px;height:17px}.mini{font-size:11px;color:#8da3ac}.footer{padding:8px 20px 20px;text-align:center;color:#617784;font-size:11px}.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+#projector{display:none}.projector-mode{height:100vh;overflow:hidden;background:#000}.projector-mode #presenter{display:none}.projector-mode #projector{display:block;width:100%;height:100vh}.projector-mode .stage{width:100%;height:100vh;border:0;border-radius:0;padding:7% 6%;}.projector-mode .stage .lyric{font-size:var(--projection-font,5.4vw);line-height:1.47}.projector-mode .stage[data-many="true"] .lyric{font-size:calc(var(--projection-font,5.4vw) * .78)}.projector-mode .stage .section-label{font-size:1.45vw}.projector-mode .stage .screen-foot{font-size:1.15vw}.projector-mode .stage .screen-tag{font-size:1.15vw}.projector-mode .stage .empty-message{font-size:3.1vw}
+@media(max-width:1350px){.app-grid{grid-template-columns:210px minmax(400px,1fr)}.edit-pane{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-content:start}.edit-pane>h2{grid-column:1/-1}.edit-pane .settings{grid-column:2;grid-row:2/span 4;border-top:0;padding-top:0}.text-area{min-height:185px}}@media(max-width:790px){.topbar{padding:12px;flex-direction:column;align-items:stretch}.app-grid{grid-template-columns:1fr;padding:10px}.song-list{max-height:170px}.edit-pane{display:flex}.edit-pane .settings{border-top:1px solid var(--line);padding-top:12px}.stage-wrap{aspect-ratio:16/10}.controls{gap:6px}.btn{padding:9px}.stage-wrap .stage .lyric{font-size:3.6vw!important}.stage-wrap .stage[data-many="true"] .lyric{font-size:3vw!important}}
+
+/* One-window presentation fallback: works even if popups are blocked. */
+#inlineClose{display:none;position:fixed;z-index:2001;top:18px;left:18px;background:#1b2933;border:1px solid #56737e;border-radius:30px;color:#fff;padding:10px 18px;font-weight:700;cursor:pointer;opacity:.32;transition:opacity .2s}
+#inlineClose:hover,#inlineClose:focus-visible{opacity:1}
+body.inline-stage-mode{height:100vh;overflow:hidden;background:#000}
+body.inline-stage-mode #presenter{display:none}
+body.inline-stage-mode #projector{display:block;width:100%;height:100vh;border:0;border-radius:0;padding:7% 6%}
+body.inline-stage-mode #inlineClose{display:block}
+body.inline-stage-mode .stage .lyric{font-size:var(--projection-font,5.4vw);line-height:1.47}
+body.inline-stage-mode .stage[data-many="true"] .lyric{font-size:calc(var(--projection-font,5.4vw) * .78)}
+body.inline-stage-mode .stage .section-label{font-size:1.45vw}
+body.inline-stage-mode .stage .screen-foot,body.inline-stage-mode .stage .screen-tag{font-size:1.15vw}
+body.inline-stage-mode .stage .empty-message{font-size:3.1vw}
+
+/* Full song mode */
+.mode-options{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:#111d26;padding:12px;border:1px solid #2d4552;border-radius:12px}
+.mode-label{font-size:12px;font-weight:750;color:#e6eff1;margin-inline-end:8px}
+.mode-choice.active{border-color:#68d9c7;background:#174c50;color:#c8fff4;box-shadow:0 0 0 1px #68d9c740 inset}
+.mode-hint{flex-basis:100%;font-size:11px;color:#90a5b0;line-height:1.5}
+.stage[data-view="all"]{justify-content:flex-start;padding-top:6%;padding-bottom:6%;}
+.stage .full-song-header{flex-shrink:0;width:100%;color:#f8fbfc;font-size:clamp(16px,2.15vw,38px);font-weight:850;padding-bottom:1.1%;margin-bottom:1%;border-bottom:1px solid #ffffff28;text-shadow:0 0 20px #0008}
+.stage .full-song-scroll{width:100%;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#8ea3a766 transparent;scroll-behavior:smooth;padding:1% 3% 7%;text-align:center}
+.stage .full-song-scroll::-webkit-scrollbar{width:7px}.stage .full-song-scroll::-webkit-scrollbar-thumb{background:#90aaaf66;border-radius:10px}
+.stage .full-section{margin:0 auto 1.1em;max-width:100%;}
+.stage .full-section-label{font-size:clamp(9px,1.1vw,18px);font-weight:650;color:#9cbcc1;margin:1em auto .65em;opacity:.9}
+.stage .full-line{font-size:calc(var(--projection-font,5.4vw) * .56);line-height:1.6;font-weight:740;color:#eef3f7;opacity:.83;padding:.14em .28em;margin:.17em auto;max-width:100%;width:fit-content;border-radius:.23em;overflow-wrap:anywhere;transition:background .15s,color .15s,opacity .15s}
+.stage .full-line.current{color:var(--main);opacity:1;background:#ffffff12;text-shadow:0 0 30px color-mix(in srgb,var(--main) 26%,transparent)}
+.stage .full-line.past{opacity:.54}
+.stage[data-view="all"] .screen-foot{background:linear-gradient(0deg,#061016 30%,transparent);bottom:0;left:0;right:0;padding:2.5% 6% 2%;pointer-events:none}
+.stage-wrap .stage[data-view="all"] .full-song-header{font-size:clamp(12px,1.8vw,22px)}
+.stage-wrap .stage[data-view="all"] .full-song-scroll{padding:1% 2% 6%}
+.stage-wrap .stage[data-view="all"] .full-line{font-size:clamp(12px,1.85vw,24px)}
+.stage-wrap .stage[data-view="all"] .full-section-label{font-size:clamp(8px,.95vw,13px)}
+@media(max-width:790px){.mode-options{gap:6px}.mode-label{flex-basis:100%}.stage-wrap .stage[data-view="all"] .full-line{font-size:3vw}}
+
+/* Entire song on one screen — automatically downscaled */
+.projector-mode #projector,body.inline-stage-mode #projector{display:flex}
+.stage[data-view="fit"]{justify-content:flex-start;padding-top:6%;padding-bottom:6%;}
+.stage .fit-song-title{flex:0 0 auto;width:100%;color:#fff;font-size:clamp(15px,2.2vw,39px);font-weight:850;padding-bottom:1%;border-bottom:1px solid #ffffff2a;margin-bottom:1.1%}
+.stage .fit-song-columns{flex:1 1 0px;height:0;min-height:0;width:100%;display:grid;grid-template-rows:minmax(0,1fr);grid-template-columns:repeat(var(--fit-cols,2),minmax(0,1fr));gap:1.2vw;align-items:start;text-align:center;overflow:hidden;font-size:40px}
+.stage .fit-song-column{min-width:0;height:100%;overflow:hidden;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:.14em;border-inline-start:1px solid #ffffff20;padding-inline:.4vw}
+.stage .fit-song-column:last-child{border-inline-start:0}
+.stage .fit-line{font-size:inherit;line-height:1.35;font-weight:700;color:#e7eef2;opacity:.92;overflow-wrap:anywhere;white-space:normal;margin:0;padding:.12em .08em;flex:0 0 auto}
+.stage .fit-line.current{color:var(--main);background:#ffffff17;border-radius:.22em;font-weight:850;opacity:1}
+.stage .fit-line.past{opacity:.63}
+.stage[data-view="fit"] .screen-foot{bottom:0;left:0;right:0;padding:2.3% 6% 2%;background:linear-gradient(0deg,#07131c 20%,transparent);pointer-events:none}
+.stage-wrap .stage[data-view="fit"] .fit-song-title{font-size:clamp(12px,1.8vw,22px)}
+.stage-wrap .stage[data-view="fit"] .fit-song-columns{gap:5px}
+.footer-credit a{color:var(--cyan);text-decoration:none;font-weight:700}.footer-credit a:hover,.footer-credit a:focus-visible{text-decoration:underline}.footer-credit{display:inline-block;direction:ltr}
+</style>
+</head>
+<body>
+<div id="presenter">
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark">♫</div><div><strong>SHAMS STAGE</strong><span>LYRIC FLOW · كلمات الأغاني على المسرح</span></div></div>
+    <div class="top-actions"><span class="chip">● يعمل دون إنترنت</span><button id="importBtn" class="btn ghost">＋ استيراد ملف نصّي</button><input id="fileInput" class="visually-hidden" type="file" accept=".txt,.md,text/plain,text/markdown"><button id="inlineScreen" class="btn primary">▶ عرض مباشر هنا</button><button id="openScreen" class="btn ghost">▣ شاشة ثانية</button></div>
+  </header>
+  <div class="app-grid">
+    <aside class="pane"><div class="pane-head"><div><h2>قائمة الأغاني</h2><small id="songCount">أغنية واحدة</small></div><button id="addSong" class="btn small" title="أضف أغنية">＋</button></div><div id="songList" class="song-list"></div><div class="side-note">رتّب الأغاني قبل العرض، ثم اختر الأغنية المطلوبة. يُحفظ النص محلياً على هذا المتصفح تلقائياً.</div></aside>
+    <main class="pane">
+      <div class="workspace">
+        <div class="heading-row"><div><div class="eyebrow">LIVE PREVIEW</div><h1 id="previewHeading">معاينة المسرح</h1></div><span class="subtle">نسبة العرض 16:9</span></div>
+        <div class="stage-wrap"><div id="previewStage" class="stage"></div></div>
+        <div class="control-status"><span class="progress-text" id="lineStatus">السطر 1 / 1</span><span class="subtle" id="screenStatus">افتح شاشة العرض على الشاشة الكبيرة</span></div>
+        <div class="controls"><button id="prevBtn" class="btn control-main">→ السابق <span class="key">←</span></button><button id="nextBtn" class="btn primary control-main">التالي ← <span class="key">Space</span></button><button id="blackoutBtn" class="btn">◼ إخفاء الشاشة <span class="key">B</span></button><button id="resetBtn" class="btn ghost">↺ البداية</button></div>
+        <div class="mode-options" role="group" aria-label="طريقة عرض الأغنية">
+          <div class="mode-label">طريقة عرض الكلمات</div>
+          <button type="button" class="btn small mode-choice active" id="modeStanza" aria-pressed="true">المقطع الحالي</button>
+          <button type="button" class="btn small mode-choice" id="modeFull" aria-pressed="false">♫ الأغنية كاملة مع تمرير</button>
+          <button type="button" class="btn small mode-choice" id="modeFit" aria-pressed="false">▦ كلها بشاشة واحدة</button>
+          <div class="mode-hint">اختر تمريرًا بخط مريح، أو عرض كل الأسطر دفعة واحدة بخط يتقلّص تلقائيًا للأغاني الطويلة.</div>
+        </div>
+        <div class="auto-row"><label class="switch"><input type="checkbox" id="autoToggle"><span>انتقال تلقائي بين الأسطر</span></label><span class="mini">للأغاني ذات الإيقاع الثابت فقط</span></div>
+        <div class="control-status"><span class="subtle">للتحكم من لوحة المفاتيح: <b>Space</b> التالي، <b>←</b> السابق، <b>B</b> إظلام</span><span class="subtle">للتكبير على الشاشة الأخرى: <b>F11</b></span></div>
+      </div>
+      <section class="cue-panel"><h3>الأسطر — اضغط على أي سطر للانتقال إليه</h3><div id="cueList" class="cues"></div></section>
+    </main>
+    <aside class="pane edit-pane">
+      <h2>تحرير النص والمظهر</h2>
+      <div><label class="form-label" for="songTitle">اسم الأغنية</label><input id="songTitle" class="text-input" placeholder="عنوان الأغنية" maxlength="100"></div>
+      <div><label class="form-label" for="songLyrics">كلمات الأغنية</label><textarea id="songLyrics" class="text-area" placeholder="الصق الكلمات هنا..."></textarea><div class="field-note">كل سطر هو خطوة أثناء الغناء. اترك سطراً فارغاً بين المقاطع، ويمكنك تسمية أي مقطع مثل <b>[الكورال]</b> أو <b>[المقطع الأول]</b>.</div></div>
+      <div class="inline-actions"><button id="deleteSong" class="btn small danger">حذف الأغنية</button><button id="downloadSongs" class="btn small ghost">تصدير نسخة احتياطية</button><input id="backupInput" class="visually-hidden" type="file" accept=".json,application/json"><button id="restoreSongs" class="btn small ghost">استعادة النسخة</button></div>
+      <div class="settings">
+        <h2>إعدادات شاشة العرض</h2>
+        <div class="settings-grid" style="margin-top:13px">
+          <div><label class="form-label" for="themeSelect">الخلفية</label><select id="themeSelect" class="select"><option value="night">ليل المسرح</option><option value="velvet">مخملي</option><option value="pure">أسود كامل</option></select></div>
+          <div><label class="form-label" for="accentSelect">لون السطر الحالي</label><select id="accentSelect" class="select"><option value="gold">ذهبي</option><option value="teal">فيروزي</option><option value="white">أبيض</option><option value="rose">وردي هادئ</option></select></div>
+        </div>
+        <div style="margin-top:15px"><div class="range-line"><label for="fontRange">حجم الخط على الشاشة الكبيرة</label><strong id="fontVal">5.4</strong></div><input class="range" type="range" id="fontRange" min="3" max="8.5" step="0.2" value="5.4"></div>
+        <div style="margin-top:15px"><div class="range-line"><label for="timeRange">ثوانٍ لكل سطر (الوضع التلقائي)</label><strong id="timeVal">5</strong></div><input class="range" type="range" id="timeRange" min="2" max="20" step="1" value="5"></div>
+      </div>
+    </aside>
+  </div>
+  <footer class="footer">SHAMS STAGE · LYRIC FLOW · يعمل محلياً — لا يرفع كلمات الأغاني إلى أي خادم <span class="footer-credit"> | Developed by <a href="https://saleemshams.com" target="_blank" rel="noopener noreferrer" dir="ltr">Saleem Shams · saleemshams.com</a></span></footer>
+</div>
+<div id="projector" class="stage" aria-label="شاشة عرض كلمات الأغاني"></div><button id="inlineClose" type="button" aria-label="إغلاق العرض والعودة للتحكم">✕ خروج من العرض (Esc)</button>
+<script>
+(()=>{'use strict';
+const PROJECTION=new URLSearchParams(location.search).get('projector')==='1';
+const STORE='shams_stage_lyrics_community_v1';
+const TARGET_ORIGIN=location.protocol==='file:'?'*':location.origin;
+const SAMPLE=[{"id": "demo-1", "title": "نص تجريبي - Demo", "lyrics": "[المقطع الأول]\nنبدأ العرض من هنا\nوتضيء الشاشة أمامنا\n\n[المقطع الثاني]\nهذا نص لتجربة النظام\nيمكنك استبداله بكلماتك"}];
+let data={songs:SAMPLE,selectedId:'demo-1',settings:{theme:'night',accent:'gold',font:5.4,seconds:5,view:'stanza'}};
+try{const saved=JSON.parse(localStorage.getItem(STORE));if(saved&&Array.isArray(saved.songs)&&saved.songs.length){data={...data,...saved,settings:{...data.settings,...(saved.settings||{})}}}}catch(e){}
+let current=0,blackout=false,auto=false,ticker=null,projectorWindow=null;
+const $=id=>document.getElementById(id);
+const escapeHTML=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const activeSong=()=>data.songs.find(s=>s.id===data.selectedId)||data.songs[0];
+function parseLyrics(src){let sections=[],group={label:'المقطع 1',lines:[]};let n=1;
+ function flush(){if(group.lines.length){sections.push(group);n++;}group={label:'المقطع '+n,lines:[]}}
+ for(const raw of String(src||'').split(/\r?\n/)){const line=raw.trim();if(!line){flush();continue}const tag=line.match(/^\[(.+)\]$/);if(tag){if(group.lines.length)flush();group.label=tag[1].trim().slice(0,55);continue}group.lines.push(line)}flush();let flat=[];sections.forEach((g,si)=>g.lines.forEach((text,li)=>flat.push({text,si,li})));return{sections,flat}}
+function save(){if(PROJECTION)return;try{localStorage.setItem(STORE,JSON.stringify(data))}catch(e){}}
+function stopAuto(){auto=false;if(ticker){clearInterval(ticker);ticker=null}if(!PROJECTION&&$('autoToggle'))$('autoToggle').checked=false}
+function advanceBy(delta){const p=parseLyrics(activeSong().lyrics);current=Math.max(0,Math.min(Math.max(p.flat.length-1,0),current+delta));if(auto&&current>=p.flat.length-1)stopAuto();renderLive()}
+function playAuto(){stopAuto();auto=true;$('autoToggle').checked=true;const secs=Math.max(2,Number(data.settings.seconds)||5);ticker=setInterval(()=>advanceBy(1),secs*1000)}
+function stageMarkup(p,song,idx,theme,accent,font,blank){const total=p.flat.length;const item=p.flat[Math.max(0,Math.min(idx,total-1))];const sec=item?p.sections[item.si]:null;const title=song?.title||'جاهزون للغناء';const progress=total?(idx+1)/total*100:0;
+ let lyrics=sec?sec.lines.map((line,i)=>`<div class="lyric ${i===item.li?'current':i<item.li?'past':''}">${escapeHTML(line)}</div>`).join(''):'<div class="empty-message">أضف كلمات الأغنية أولاً<small>ثم افتح شاشة العرض</small></div>';
+ return `<div class="screen-tag">SHAMS STAGE / LIVE</div>${sec?`<div class="section-label">${escapeHTML(sec.label)}</div>`:''}<div class="stanza">${lyrics}</div><div class="screen-foot"><span>${escapeHTML(title)}</span><div class="track"><div class="fill" style="width:${progress}%"></div></div><span>${total?`${idx+1} / ${total}`:'—'}</span></div>`;
+}
+function fitSongMarkup(p,song,idx){
+ const total=p.flat.length;
+ const colCount=Math.min(8,Math.max(1,Math.ceil(total/11)));
+ const rows=Math.ceil(total/colCount);
+ let columns=[];
+ for(let c=0;c<colCount;c++){
+  const start=c*rows,items=p.flat.slice(start,start+rows);
+  const rowsHtml=items.map((item,j)=>{
+   const n=start+j;
+   return `<div class="fit-line ${n===idx?'current':n<idx?'past':''}" data-line="${n}">${escapeHTML(item.text)}</div>`;
+  }).join('');
+  columns.push(`<div class="fit-song-column">${rowsHtml}</div>`);
+ }
+ const progress=total?(idx+1)/total*100:0;
+ return `<div class="screen-tag">SHAMS STAGE / LIVE</div><div class="fit-song-title">${escapeHTML(song?.title||'جاهزون للغناء')}</div><div class="fit-song-columns" style="--fit-cols:${colCount}">${columns.join('')}</div><div class="screen-foot"><span>كل الكلمات على شاشة واحدة</span><div class="track"><div class="fill" style="width:${progress}%"></div></div><span>${total?`${idx+1} / ${total}`:'—'}</span></div>`;
+}
+function sizeFitSong(el){
+ const area=el.querySelector('.fit-song-columns');
+ if(!area||!area.clientHeight||!area.clientWidth)return;
+ let font=Math.min(50,el.clientWidth*.038);
+ for(let t=0;t<90;t++){
+  area.style.fontSize=font+'px';
+  const tooLarge=Array.from(area.children).some(c=>c.scrollHeight>area.clientHeight+1||c.scrollWidth>c.clientWidth+2);
+  if(!tooLarge||font<=5)break;
+  font-=.6;
+ }
+}
+function allSongMarkup(p,song,idx){
+  const total=p.flat.length;
+  const progress=total?(idx+1)/total*100:0;
+  let k=0;
+  const groups=p.sections.map(sec=>{
+    const lines=sec.lines.map(line=>{const n=k++;return `<div class="full-line ${n===idx?'current':n<idx?'past':''}" data-line="${n}">${escapeHTML(line)}</div>`}).join('');
+    return `<section class="full-section"><div class="full-section-label">${escapeHTML(sec.label)}</div>${lines}</section>`;
+  }).join('');
+  return `<div class="screen-tag">SHAMS STAGE / LIVE</div><div class="full-song-header">${escapeHTML(song?.title||'جاهزون للغناء')}</div><div class="full-song-scroll" tabindex="0" aria-label="كلمات الأغنية الكاملة">${groups||'<div class="empty-message">أضف كلمات الأغنية أولاً</div>'}</div><div class="screen-foot"><span>الأغنية كاملة · تمرير</span><div class="track"><div class="fill" style="width:${progress}%"></div></div><span>${total?`${idx+1} / ${total}`:'—'}</span></div>`;
+}
+function alignCurrentLine(el){
+ const list=el.querySelector('.full-song-scroll');
+ const item=list?.querySelector('.full-line.current');
+ if(!item)return;
+ const viewport=list.getBoundingClientRect(),rect=item.getBoundingClientRect();
+ const target=list.scrollTop+(rect.top-viewport.top)-(list.clientHeight*.36);
+ list.scrollTop=Math.max(0,target);
+}
+function makePayload(){const song=activeSong();return{song:{title:song.title,lyrics:song.lyrics},idx:current,blackout,settings:data.settings}}
+function paintStage(el,payload){
+ const {song,idx,blackout:b,settings}=payload;
+ const p=parseLyrics(song.lyrics),clamped=Math.max(0,Math.min(Math.max(p.flat.length-1,0),idx));
+ const sec=p.flat[clamped]?p.sections[p.flat[clamped].si]:null;
+ const view=['all','fit'].includes(settings.view)?settings.view:'stanza';
+ const listBefore=el.querySelector('.full-song-scroll');
+ const priorScroll=listBefore?.scrollTop||0;
+ const priorView=el.dataset.view;
+ const priorSong=el.dataset.songTitle;
+ const priorLyrics=el.dataset.songLength;
+ el.dataset.theme=settings.theme;
+ el.dataset.accent=settings.accent;
+ el.dataset.view=view;
+ el.dataset.songTitle=song.title;
+ el.dataset.songLength=String(song.lyrics.length);
+ el.dataset.many=String((sec?.lines.length||0)>4);
+ el.classList.toggle('blackout',!!b);
+ el.style.setProperty('--projection-font',(Number(settings.font)||5.4)+'vw');
+ el.innerHTML=view==='all'?allSongMarkup(p,song,clamped):view==='fit'?fitSongMarkup(p,song,clamped):stageMarkup(p,song,clamped,settings.theme,settings.accent,settings.font,b);
+ if(view==='fit')sizeFitSong(el);
+ if(view==='all'){
+   const list=el.querySelector('.full-song-scroll');
+   if(priorView==='all'&&priorSong===song.title&&priorLyrics===String(song.lyrics.length))list.scrollTop=priorScroll;
+   alignCurrentLine(el);
+ }
+}
+function sendState(){if(projectorWindow&&!projectorWindow.closed){try{projectorWindow.postMessage({type:'stage-sync',payload:makePayload()},TARGET_ORIGIN);$('screenStatus').textContent='● شاشة العرض متصلة'}catch(e){}}else if($('screenStatus')){$('screenStatus').textContent='افتح شاشة العرض على الشاشة الكبيرة'}}
+function renderLive(){if(PROJECTION)return;const song=activeSong(),p=parseLyrics(song.lyrics);current=Math.max(0,Math.min(current,Math.max(p.flat.length-1,0)));paintStage($('previewStage'),makePayload());if(document.body.classList.contains('inline-stage-mode'))paintStage($('projector'),makePayload());$('previewHeading').textContent=song.title||'معاينة المسرح';$('lineStatus').textContent=p.flat.length?`السطر ${current+1} من ${p.flat.length}`:'لا توجد أسطر بعد';$('blackoutBtn').textContent=blackout?'◧ إظهار الكلمات  B':'◼ إخفاء الشاشة  B';$('prevBtn').disabled=current===0;$('nextBtn').disabled=!p.flat.length||current===p.flat.length-1;
+ let cues='',offset=0;p.sections.forEach(sec=>{cues+=`<div class="cue-heading">${escapeHTML(sec.label)}</div>`;sec.lines.forEach(line=>{cues+=`<button class="cue ${offset===current?'is-current':''}" data-cue="${offset}"><span class="index">${String(offset+1).padStart(2,'0')}</span><span>${escapeHTML(line)}</span></button>`;offset++})});$('cueList').innerHTML=cues||'<span class="subtle">أضف الكلمات لتظهر هنا.</span>';const el=$('cueList').querySelector('.is-current');if(el){el.scrollIntoView({block:'nearest',behavior:'smooth'})}sendState()}
+function renderSongs(){if(PROJECTION)return;$('songCount').textContent=`${data.songs.length} أغنية`;$('songList').innerHTML=data.songs.map((s,i)=>`<button class="song ${s.id===data.selectedId?'active':''}" data-id="${escapeHTML(s.id)}"><span class="song-num">${i+1}</span><span class="song-name">${escapeHTML(s.title||'أغنية بلا اسم')}</span></button>`).join('');const s=activeSong();$('songTitle').value=s.title;$('songLyrics').value=s.lyrics}
+function fullRender(){renderSongs();renderLive()}
+function selectSong(id){if(!data.songs.some(s=>s.id===id))return;stopAuto();data.selectedId=id;current=0;blackout=false;save();fullRender()}
+function newSong(){const id='song-'+Date.now()+'-'+Math.random().toString(36).slice(2,6);data.songs.push({id,title:'أغنية جديدة',lyrics:'[المقطع الأول]\nضع أول سطر هنا\nضع السطر الثاني هنا'});selectSong(id);$('songTitle').focus();$('songTitle').select()}
+function doImport(file){if(!file)return;const reader=new FileReader();reader.onload=()=>{const id='song-'+Date.now();data.songs.push({id,title:file.name.replace(/\.(txt|md)$/i,''),lyrics:String(reader.result||'')});selectSong(id)};reader.readAsText(file,'UTF-8')}
+function backup(){const name='ShamsStage_lyrics_backup.json';const blob=new Blob([JSON.stringify({songs:data.songs,settings:data.settings},null,2)],{type:'application/json;charset=utf-8'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+function restore(file){if(!file)return;const reader=new FileReader();reader.onload=()=>{try{const obj=JSON.parse(String(reader.result||''));if(!Array.isArray(obj.songs)||!obj.songs.length||!obj.songs.every(s=>typeof s.title==='string'&&typeof s.lyrics==='string'))throw Error('format');if(!confirm('استبدال الأغاني الحالية بالأغاني الموجودة في النسخة الاحتياطية؟'))return;data.songs=obj.songs.map((s,i)=>({id:'restored-'+Date.now()+'-'+i,title:s.title,lyrics:s.lyrics}));data.settings={...data.settings,...obj.settings};data.selectedId=data.songs[0].id;current=0;blackout=false;stopAuto();save();renderSettings();fullRender()}catch(e){alert('تعذرت قراءة النسخة الاحتياطية. اختر ملف JSON تم تصديره من البرنامج.')}};reader.readAsText(file,'UTF-8')}
+function renderViewButtons(){
+ const full=data.settings.view==='all';const fit=data.settings.view==='fit';
+ $('modeStanza').classList.toggle('active',!full&&!fit);
+ $('modeStanza').setAttribute('aria-pressed',String(!full&&!fit));
+ $('modeFull').classList.toggle('active',full);
+ $('modeFull').setAttribute('aria-pressed',String(full));
+ $('modeFit').classList.toggle('active',fit);
+ $('modeFit').setAttribute('aria-pressed',String(fit));
+}
+function changeView(view){data.settings.view=view;save();renderViewButtons();renderLive()}
+function renderSettings(){renderViewButtons();$('themeSelect').value=data.settings.theme;$('accentSelect').value=data.settings.accent;$('fontRange').value=data.settings.font;$('fontVal').textContent=data.settings.font;$('timeRange').value=data.settings.seconds;$('timeVal').textContent=data.settings.seconds}
+function openProjector(){const url=location.href.split('?')[0].split('#')[0]+'?projector=1';projectorWindow=window.open(url,'shams-stage-screen','width=1250,height=760,resizable=yes');if(!projectorWindow){alert('المتصفح منع فتح النافذة الثانية. استخدم زر «عرض مباشر هنا» بدلًا منها.');return}projectorWindow.focus();sendState()}
+window.addEventListener('message',ev=>{if(ev.source!==(PROJECTION?window.opener:projectorWindow))return;if(location.protocol!=='file:'&&ev.origin!==location.origin)return;const x=ev.data;if(!x||typeof x!=='object')return;if(PROJECTION){if(x.type==='stage-sync'&&x.payload){paintStage($('projector'),x.payload)}}else{if(x.type==='stage-ready')sendState();if(x.type==='stage-command'){if(x.command==='next')advanceBy(1);if(x.command==='prev')advanceBy(-1);if(x.command==='blackout'){blackout=!blackout;renderLive()}}}});
+if(PROJECTION){document.body.classList.add('projector-mode');paintStage($('projector'),makePayload());document.title='SHAMS STAGE — شاشة العرض';if(window.opener)window.opener.postMessage({type:'stage-ready'},TARGET_ORIGIN);document.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight',' ','b','B'].includes(e.key)){e.preventDefault();const cmd=e.key==='ArrowLeft'?'prev':e.key==='b'||e.key==='B'?'blackout':'next';window.opener?.postMessage({type:'stage-command',command:cmd},TARGET_ORIGIN)}});return}
+function closeInlineStage(){document.body.classList.remove('inline-stage-mode');if(document.fullscreenElement){document.exitFullscreen().catch(()=>{})}}
+function openInlineStage(){document.body.classList.add('inline-stage-mode');paintStage($('projector'),makePayload());document.documentElement.requestFullscreen?.().catch(()=>{});}
+$('modeStanza').onclick=()=>changeView('stanza');$('modeFull').onclick=()=>changeView('all');$('modeFit').onclick=()=>changeView('fit');
+$('inlineScreen').onclick=openInlineStage;$('inlineClose').onclick=closeInlineStage;
+$('openScreen').onclick=openProjector;$('addSong').onclick=newSong;$('prevBtn').onclick=()=>advanceBy(-1);$('nextBtn').onclick=()=>advanceBy(1);$('blackoutBtn').onclick=()=>{blackout=!blackout;renderLive()};$('resetBtn').onclick=()=>{current=0;stopAuto();blackout=false;renderLive()};$('importBtn').onclick=()=>$('fileInput').click();$('fileInput').onchange=e=>{doImport(e.target.files[0]);e.target.value=''};
+$('songList').onclick=e=>{const b=e.target.closest('[data-id]');if(b)selectSong(b.dataset.id)};$('cueList').onclick=e=>{const b=e.target.closest('[data-cue]');if(b){current=Number(b.dataset.cue);renderLive()}};
+$('songTitle').oninput=e=>{activeSong().title=e.target.value;save();renderSongNames();renderLive()};function renderSongNames(){const s=$('songList').querySelector('.song.active .song-name');if(s)s.textContent=activeSong().title||'أغنية بلا اسم'};
+let lyricSaveTimer=null;$('songLyrics').oninput=e=>{activeSong().lyrics=e.target.value;clearTimeout(lyricSaveTimer);lyricSaveTimer=setTimeout(save,300);renderLive()};
+$('deleteSong').onclick=()=>{if(data.songs.length===1){alert('يجب أن تبقى أغنية واحدة على الأقل. يمكنك مسح النص وتغييره.');return}if(!confirm('حذف هذه الأغنية نهائياً من القائمة؟'))return;data.songs=data.songs.filter(s=>s.id!==data.selectedId);selectSong(data.songs[0].id)};
+$('downloadSongs').onclick=backup;$('restoreSongs').onclick=()=>$('backupInput').click();$('backupInput').onchange=e=>{restore(e.target.files[0]);e.target.value=''};
+$('themeSelect').onchange=e=>{data.settings.theme=e.target.value;save();renderLive()};$('accentSelect').onchange=e=>{data.settings.accent=e.target.value;save();renderLive()};$('fontRange').oninput=e=>{data.settings.font=Number(e.target.value);$('fontVal').textContent=e.target.value;save();renderLive()};$('timeRange').oninput=e=>{data.settings.seconds=Number(e.target.value);$('timeVal').textContent=e.target.value;save();if(auto)playAuto()};$('autoToggle').onchange=e=>{if(e.target.checked)playAuto();else stopAuto()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('inline-stage-mode')){closeInlineStage();return}const t=(e.target.tagName||'').toLowerCase();if(['input','textarea','select'].includes(t)||e.ctrlKey||e.metaKey||e.altKey||e.target.isContentEditable)return;if(e.code==='Space'||e.key==='ArrowRight'){e.preventDefault();advanceBy(1)}else if(e.key==='ArrowLeft'){e.preventDefault();advanceBy(-1)}else if(e.key==='b'||e.key==='B'){blackout=!blackout;renderLive()}});
+renderSettings();fullRender();
+})();
+</script>
+</body>
+</html>
